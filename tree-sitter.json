@@ -15,7 +15,7 @@
     }
   ],
   "metadata": {
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "Tree-sitter parser family for Celestia Property List documents",
     "authors": [
       {

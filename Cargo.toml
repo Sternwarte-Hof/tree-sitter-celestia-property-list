@@ -1,10 +1,10 @@
 [package]
 name = "tree-sitter-celestia-property-list"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 license = "MIT"
 authors = ["Tobias Feigel <info@feigel.it>"]
-repository = "https://github.com/fits-ki/tree-sitter-celestia-property-list"
+repository = "https://github.com/Sternwarte-Hof/tree-sitter-celestia-property-list"
 description = "Tree-sitter parser family for Celestia Property List documents"
 
 [dependencies]
